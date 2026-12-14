@@ -1,0 +1,65 @@
+.videoo {
+    position: absolute;
+      left: 90;
+      top: 190;
+      height: 700;
+      width: 700;
+      max-width: 100%;
+      border-radius: 0;
+  }
+    .title {
+    font-family: 'Sacramento', cursive;
+    font-size: 4rem;
+    color: #ffe6cc; /* Creamy contrast against dark brown */
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+    letter-spacing: 1px;
+    margin: 20px 0;
+    animation: fadeIn 1.5s ease-out forwards;
+  }
+      .tagline {
+    font-family: 'Poppins', sans-serif;
+    font-size: 2.2rem; /* BIGGER and clean */
+    font-weight: 600;
+    color: #f5d7b9;
+    padding: 12px 24px;
+    background: rgba(255, 255, 255, 0.06); /* faded creamy overlay */
+    border-left: 5px solid #f5d7b9;
+    border-radius: 12px;
+    display: inline-block;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.25);
+    letter-spacing: 1.2px;
+    margin-bottom: 40px;
+    backdrop-filter: blur(5px); /* soft-glass feel */
+    animation: floatIn 1.2s ease-in-out;
+  }
+    
+    .coffee-options {
+      position: absolute;
+      right: 13cm;           /* Perfectly centered-ish */
+      top: 6cm;
+      display: flex;
+      flex-direction: column;
+      gap: 25px;
+    }
+
+    .coffee-options button {
+      font-family: 'Bebas Neue', cursive;   /* ✅ Gen Z font */
+      font-size: 2rem;                      /* ✅ Bigger text inside buttons */
+      color: #3e1f0d;
+      background-color: #e5c4a1;
+      border: none;
+      border-radius: 40px;
+      width: 7cm;
+      height: 2.5cm;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .coffee-options button:hover {
+      background-color: #b67d50;
+      color: white;
+      transform: scale(1.08);
+    }

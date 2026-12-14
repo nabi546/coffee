@@ -1,0 +1,112 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #ede0d4;
+  color: #4e342e;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 3rem 2rem;
+}
+
+h1 {
+  font-family: 'Bebas Neue', cursive;
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  color: #4e342e;
+  letter-spacing: 2px;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+p.tagline {
+  font-size: 1.3rem;
+  font-style: italic;
+  color: #a47148;
+  margin-bottom: 2.5rem;
+}
+
+.mood-bar {
+  width: 80%;
+  max-width: 600px;
+  height: 25px;
+  background: #f5e6da;
+  border-radius: 15px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.mood-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #ddb892, #b08968);
+  animation: fillMood 5s ease-out forwards;
+}
+
+@keyframes fillMood {
+  0% { width: 0%; }
+  100% { width: 100%; }
+}
+
+.mood-label {
+  position: absolute;
+  top: 50%;
+  right: 0.000005%;
+  transform: translate(-50%, -50%);
+  font-size: 1rem;
+  font-weight: bold;
+  color: #4e342e;
+}
+
+.quote {
+  margin-top: 3rem;
+  font-style: italic;
+  font-size: 1.1rem;
+  color: #a47148;
+  text-align: center;
+  max-width: 600px;
+}
+
+.zodiac-section {
+  margin-top: 3rem;
+  background-color: #f5e6da;
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  max-width: 500px;
+  width: 100%;
+}
+
+.zodiac-section input[type="date"] {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #b08968;
+  font-family: 'Poppins';
+  margin-bottom: 1rem;
+}
+
+.zodiac-section button {
+  background: linear-gradient(135deg, #ddb892, #b08968);
+  color: #fffaf5;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 20px;
+  font-family: 'Bebas Neue';
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.zodiac-section button:hover {
+  transform: scale(1.05);
+}
+
+#zodiac-result {
+  margin-top: 1rem;
+  font-style: italic;
+  font-size: 1rem;
+  color: #4e342e;
+}

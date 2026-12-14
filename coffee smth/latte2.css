@@ -1,0 +1,67 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #3e2723; /* Deep roasted coffee */
+  color: #f8f4f0; /* Soft ivory parchment */
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+.title {
+  font-family: 'Bebas Neue', cursive;
+  font-size: 3.5rem;
+  color: #f8f4f0;
+  letter-spacing: 1px;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: #d7c1aa; /* Faded vintage gold */
+  margin-bottom: 2rem;
+}
+
+.coffee-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(2, 180px);
+  gap: 2rem;
+  max-width: 1000px;
+  width: 100%;
+  justify-items: center;
+}
+
+.coffee-cup {
+  width: 130px;
+  height: 150px;
+  background: linear-gradient(145deg, #e5c4a1, #b67d50); /* Buttery antique bronze */
+  color: #3e1f0d;
+  border-radius: 60px 60px 20px 20px;
+  text-decoration: none;
+  font-size: 2rem;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.coffee-cup span {
+  font-size: 0.85rem;
+  margin-top: 0.4rem;
+  font-weight: bold;
+  color: #3e1f0d;
+}
+
+.coffee-cup:hover {
+  transform: translateY(-6px) scale(1.05);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.3);
+  background: linear-gradient(145deg, #c79d77, #9d6d44);
+  color: white;
+}

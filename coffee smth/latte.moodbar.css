@@ -1,0 +1,145 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f7f0ea; /* muted creamy latte */
+  color: #3e2a1c; /* deep espresso */
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 3rem 2rem;
+}
+
+h1 {
+  font-family: 'Bebas Neue', cursive;
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  color: #3e2a1c;
+  letter-spacing: 2px;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+p.tagline {
+  font-size: 1.3rem;
+  font-style: italic;
+  color: #a07c64; /* accent blush */
+  margin-bottom: 2.5rem;
+}
+
+.mood-bar {
+  width: 80%;
+  max-width: 600px;
+  height: 25px;
+  background: #efe1d3; /* vintage wallpaper cream */
+  border-radius: 15px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.mood-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #d1b8a3, #ac8e7c); /* classic mocha suede */
+  animation: fillMood 5s ease-out forwards;
+}
+
+@keyframes fillMood {
+  0% { width: 0%; }
+  100% { width: 100%; }
+}
+
+.mood-label {
+  position: absolute;
+  left: 485px; /* moved to the left */
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1rem;
+  font-weight: bold;
+  color: #3e2a1c;
+}
+
+.quote {
+  margin-top: 3rem;
+  font-style: italic;
+  font-size: 1.1rem;
+  color: #a07c64;
+  text-align: center;
+  max-width: 600px;
+}
+
+.zodiac-section {
+  margin-top: 3rem;
+  background-color: #efe1d3;
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  max-width: 500px;
+  width: 100%;
+}
+
+.zodiac-section input[type="date"] {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ac8e7c;
+  font-family: 'Poppins';
+  margin-bottom: 1rem;
+}
+
+.zodiac-section button {
+  background: linear-gradient(135deg, #d1b8a3, #ac8e7c);
+  color: #fffaf5;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 20px;
+  font-family: 'Bebas Neue';
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.zodiac-section button:hover {
+  transform: scale(1.05);
+}
+
+#zodiac-result {
+  margin-top: 1rem;
+  font-style: italic;
+  font-size: 1rem;
+  color: #3e2a1c;
+}
+
+.fake-bar {
+  width: 100%;
+  height: 20px;
+  background: #e5d7cc;
+  border-radius: 12px;
+  position: relative;
+  overflow: hidden;
+  margin-top: 1rem;
+}
+
+.mood-fill {
+  width: 0%;
+  height: 100%;
+  background: #c89b8d;
+  border-radius: 12px;
+  transition: width 4s ease-out;
+}
+
+.mood-label {
+  position: absolute;
+  width: 100%;
+  text-align: left;
+  font-weight: bold;
+  font-family: 'Bebas Neue', cursive;
+  font-size: 1.2rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #4b2e2a;
+  padding-left: 1rem;
+}
+
+
+

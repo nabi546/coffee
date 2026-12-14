@@ -1,0 +1,48 @@
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Latte</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="latte.css">
+</head>
+<body>
+  <div class="gallery">
+    <img src="latte1.jpg" alt="Latte Image 1">
+  </div>
+
+  <div class="content">
+    <h1>LATTE</h1>
+    <div class="tagline">ITALIAN FOR : u paid too much for coffee... SO MAKE IT URSELF!!</div>
+
+    <div class="recipe-card">
+      <h3>Recipe</h3>
+      <ul>
+        <li>1 shot espresso</li>
+        <li>3/4 cup steamed milk</li>
+        <li>1/4 cup milk foam</li>
+        <li>Optional: Vanilla or caramel syrup</li>
+      </ul>
+      <p><strong>Steps:</strong></p>
+      <ol>
+        <li>Brew a shot of espresso.</li>
+        <li>Steam milk until hot and frothy.</li>
+        <li>Pour steamed milk over espresso.</li>
+        <li>Add foam and optional syrup. Serve hot 💖</li>
+      </ol>
+      <p><strong>DURATION : 6 min</strong></p>
+      
+    </div>
+
+    <div class="timer-section">
+    <button class="timer-button" onclick="startCountdown()">Start 6-min Timer</button>
+      <button class="timer-button" onclick="startBar()">Start Animated Timer</button>
+    </div>
+
+    <div id="countdown"></div>
+    <div id="bar" class="fake-bar" style="display: none;"></div>
+  </div>
+
+  <script src="latte.js"></script>
+</body>
+</html>

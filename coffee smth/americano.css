@@ -1,0 +1,67 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #1c1c1c; /* Charcoal brew midnight */
+  color: #f5f0eb; /* Soft cream whisper */
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+.title {
+  font-family: 'Bebas Neue', cursive;
+  font-size: 3.5rem;
+  color: #f5f0eb;
+  letter-spacing: 2px;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  color: #8c6e63;
+  margin-bottom: 2rem;
+}
+
+.coffee-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(2, 180px);
+  gap: 2rem;
+  max-width: 1000px;
+  width: 100%;
+  justify-items: center;
+}
+
+.coffee-cup {
+  width: 130px;
+  height: 150px;
+  background: linear-gradient(145deg, #a88f7d, #6a4e3c);
+  color: #f5f0eb;
+  border-radius: 60px 60px 20px 20px;
+  text-decoration: none;
+  font-size: 2rem;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.coffee-cup span {
+  font-size: 0.85rem;
+  margin-top: 0.4rem;
+  font-weight: bold;
+  color: #f5f0eb;
+}
+
+.coffee-cup:hover {
+  transform: translateY(-6px) scale(1.05);
+  background: linear-gradient(145deg, #8e7767, #4f382a);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.4);
+  color: white;
+}
